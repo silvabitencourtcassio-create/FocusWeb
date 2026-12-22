@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="FocusWeb — criação de sites profissionais, lojas e aplicativos que vendem. Peça seu orçamento." />
+<meta property="og:title" content="FocusWeb — Sites que vendem por você" />
+<meta property="og:description" content="Sites profissionais, páginas de vendas e aplicativos sob medida para o seu negócio." />
+<meta property="og:type" content="website" />
+<title>FocusWeb — Sites que vendem por você</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0908'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='%23d9a441' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E" />
+<style>
+:root{--bg:#0a0908;--surface:#141210;--surface2:#1c1915;--text:#f6efe3;--muted:#b3a58d;--accent:#d9a441;--accent2:#f0c46a;--border:#2c251b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+header{position:sticky;top:0;z-index:10;background:rgba(10,9,8,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{font-weight:900;letter-spacing:.18em;font-size:1.25rem}
+.logo small{display:block;letter-spacing:.42em;font-size:.58rem;color:var(--muted);font-weight:600}
+.logo span{color:var(--accent2)}
+.menu{display:flex;gap:1.6rem;font-size:.82rem;letter-spacing:.14em;font-weight:700}
+.menu a{color:var(--muted)} .menu a:hover{color:var(--accent2)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#241a05;font-weight:800;padding:.9rem 1.7rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid #4a3d28}
+.btn.small{padding:.65rem 1.2rem;font-size:.88rem}
+.hero{position:relative;text-align:center;padding:5.2rem 0 3.4rem}
+.hero::before{content:"";position:absolute;left:50%;top:8%;transform:translateX(-50%);width:min(880px,120vw);height:880px;border-radius:50%;background:radial-gradient(circle at 50% 32%,#241b0e 0,#14100a 46%,transparent 68%);border-top:1px solid rgba(240,196,106,.45);pointer-events:none}
+.hero>*{position:relative}
+.kicker{color:var(--accent2);letter-spacing:.34em;font-size:.78rem;font-weight:800;margin-bottom:1.2rem}
+h1{font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.06;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--accent2)}
+.hero p{color:var(--muted);font-size:1.14rem;max-width:620px;margin:1.3rem auto 2rem}
+.hero-btns{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+section{padding:3.4rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15}
+.sec-head p{color:var(--muted);max-width:440px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:1.5rem}
+.card .icon{font-size:2rem;display:block;margin-bottom:.7rem}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.96rem}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.project{border:1px solid var(--border);border-radius:20px;overflow:hidden;background:var(--surface)}
+.thumb{height:170px;display:grid;place-items:center;font-size:3.4rem;background:radial-gradient(circle at 30% 20%,#3a2c14,#14100a 70%)}
+.project div:last-child{padding:1rem 1.2rem}
+.project h3{letter-spacing:.08em;font-size:.98rem}
+.project p{color:var(--muted);font-size:.9rem}
+.project a{color:var(--accent2);font-weight:700;font-size:.9rem}
+.band{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:.6rem 0}
+.band .item{padding:1.3rem 1.5rem;border-left:1px solid var(--border)}
+.band .item:first-child{border-left:0}
+.band h3{font-size:.92rem;letter-spacing:.1em;margin-bottom:.35rem}
+.band p{color:var(--muted);font-size:.93rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:1.5rem}
+.step b{display:inline-grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#241a05;margin-bottom:.7rem}
+.step p{color:var(--muted);font-size:.95rem}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;align-items:stretch}
+.plan{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:1.7rem;display:flex;flex-direction:column;position:relative}
+.plan.pop{border-color:var(--accent);background:var(--surface2)}
+.badge{position:absolute;top:-.8rem;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--accent2),var(--accent));color:#241a05;font-weight:800;font-size:.78rem;padding:.25rem .9rem;border-radius:999px;white-space:nowrap}
+.price{font-size:2.1rem;font-weight:900;margin:.5rem 0}
+.price small{font-size:.9rem;color:var(--muted);font-weight:600}
+.plan ul{list-style:none;margin:0 0 1.5rem;flex:1}
+.plan li{padding:.34rem 0;color:var(--muted)}
+.plan li::before{content:"✓ ";color:var(--accent2);font-weight:900}
+.plan .btn{text-align:center}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.05rem 1.25rem;margin-bottom:.7rem}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin-top:.5rem}
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:start;background:radial-gradient(circle at 15% 0,#2a2010,var(--surface) 60%);border:1px solid var(--border);border-radius:26px;padding:2.2rem}
+.contact p{color:var(--muted);margin-top:.7rem}
+form{display:grid;gap:.8rem}
+label{font-size:.88rem;font-weight:700;color:var(--muted)}
+input,select,textarea{width:100%;margin-top:.3rem;background:#0f0d0a;border:1px solid var(--border);border-radius:12px;color:var(--text);padding:.85rem 1rem;font:inherit}
+#form-msg{color:var(--accent2);font-weight:700;min-height:1.4em}
+footer{border-top:1px solid var(--border);padding:2rem 0 2.6rem;color:var(--muted);text-align:center;font-size:.92rem}
+@media(max-width:820px){.menu{display:none}.contact{grid-template-columns:1fr}.band .item{border-left:0;border-top:1px solid var(--border)}.band .item:first-child{border-top:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">FocusWeb<span>.</span><small>STUDIO DIGITAL</small></a>
+  <nav class="menu"><a href="#servicos">SERVIÇOS</a><a href="#trabalhos">TRABALHOS</a><a href="#processo">PROCESSO</a><a href="#precos">PREÇOS</a><a href="#contato">CONTATO</a></nav>
+  <a class="btn small" href="https://wa.me/5551980419311?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento →</a>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">SITES · LOJAS · APLICATIVOS</div>
+    <h1>Sites que vendem<br />por <em>você.</em></h1>
+    <p>Eu crio o site do seu negócio com visual profissional, rápido no celular e no notebook, pronto pra receber clientes pelo WhatsApp e vender todos os dias.</p>
+    <div class="hero-btns">
+      <a class="btn" href="https://wa.me/5551980419311?text=Ol%C3%A1!%20Quero%20um%20site%20para%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero meu site →</a>
+      <a class="btn ghost" href="#trabalhos">Ver trabalhos</a>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="sec-head"><h2>O que eu crio pra você</h2><p>Do site simples que apresenta seu negócio até o aplicativo completo com login e pagamento.</p></div>
+    <div class="grid">
+      <div class="card"><span class="icon">🌐</span><h3>Site profissional</h3><p>Página completa do seu negócio: serviços, fotos, depoimentos, mapa e botão de WhatsApp.</p></div>
+      <div class="card"><span class="icon">🛒</span><h3>Página de vendas</h3><p>Página feita pra vender um produto ou serviço, com preço, benefícios e botão direto pra compra.</p></div>
+      <div class="card"><span class="icon">📱</span><h3>Aplicativo</h3><p>App que funciona no celular e no notebook, com cadastro de clientes, login e pagamento online.</p></div>
+      <div class="card"><span class="icon">🎨</span><h3>Identidade visual</h3><p>Logo, cores e cards de divulgação combinando com o seu site, prontos pra postar.</p></div>
+    </div>
+  </section>
+
+  <section id="trabalhos">
+    <div class="sec-head"><h2>Trabalhos em destaque</h2><p>Projetos reais, no ar e funcionando.</p></div>
+    <div class="work">
+      <article class="project"><div class="thumb">💈</div><div><h3>BARBEARIA</h3><p>Site com serviços, preços e agendamento pelo WhatsApp.</p></div></article>
+      <article class="project"><div class="thumb">🍔</div><div><h3>LANCHONETE</h3><p>Cardápio online com botão de pedido direto.</p></div></article>
+      <article class="project"><div class="thumb">💅</div><div><h3>ESTÉTICA &amp; BELEZA</h3><p>Página de vendas com pacotes e prova social.</p></div></article>
+      <article class="project"><div class="thumb">🏠</div><div><h3>IMOBILIÁRIA</h3><p>Catálogo de imóveis com busca e contato rápido.</p></div></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="band">
+      <div class="item"><h3>🎯 FEITO PRA VENDER</h3><p>Cada página é pensada pra transformar visita em cliente.</p></div>
+      <div class="item"><h3>⚡ RÁPIDO DE VERDADE</h3><p>Abre em segundos no celular, mesmo com internet fraca.</p></div>
+      <div class="item"><h3>📱💻 CELULAR E NOTEBOOK</h3><p>Bonito e fácil de usar em qualquer aparelho.</p></div>
+      <div class="item"><h3>🤝 SUPORTE DE PERTO</h3><p>Você fala direto comigo, sem robô e sem enrolação.</p></div>
+    </div>
+  </section>
+
+  <section id="processo">
+    <div class="sec-head"><h2>Como funciona</h2><p>Simples, sem você precisar entender de tecnologia.</p></div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Você me conta sua ideia</h3><p>Me fala do seu negócio e o que você quer vender. Eu monto a proposta com preço fechado.</p></div>
+      <div class="step"><b>2</b><h3>Eu crio e você aprova</h3><p>Você vê o site pronto, pede os ajustes que quiser e só aprova quando estiver do seu jeito.</p></div>
+      <div class="step"><b>3</b><h3>Site no ar, vendendo</h3><p>Publico com seu link próprio e te ensino a divulgar no WhatsApp e no Instagram.</p></div>
+    </div>
+  </section>
+
+  <section id="precos">
+    <div class="sec-head"><h2>Preços</h2><p>Valor fechado, sem surpresa. Parcele no Pix ou cartão.</p></div>
+    <p style="background:var(--surface2);border:1px solid var(--accent);border-radius:16px;padding:1rem 1.2rem;margin-bottom:1.2rem">💡 <b>Preço mais barato porque é sem domínio próprio:</b> seu site sai publicado com link pronto pra divulgar no WhatsApp e no Instagram, funciona igual e já dá pra vender. O domínio próprio (ex.: suaempresa.com.br) é opcional e cobrado à parte, se você quiser depois.</p>
+    <div class="prices">
+      <div class="plan">
+        <h3>Essencial</h3>
+        <div class="price"><small>a partir de</small> R$ 150</div>
+        <ul><li>Página única profissional</li><li>Botão de WhatsApp</li><li>Funciona no celular e notebook</li><li>Link próprio pra divulgar</li></ul>
+        <a class="btn ghost" href="#contato">Pedir o Essencial</a>
+      </div>
+      <div class="plan pop">
+        <span class="badge">Mais pedido</span>
+        <h3>Profissional</h3>
+        <div class="price"><small>a partir de</small> R$ 200</div>
+        <ul><li>Site completo com várias seções</li><li>Página de vendas do seu produto</li><li>Cards de divulgação inclusos</li><li>Prévia bonita do link no WhatsApp</li></ul>
+        <a class="btn" href="#contato">Pedir o Profissional</a>
+      </div>
+      <div class="plan">
+        <h3>Aplicativo</h3>
+        <div class="price"><small>a partir de</small> R$ 350</div>
+        <ul><li>App com login de clientes</li><li>Planos pagos e pagamento no Pix</li><li>Instala na tela inicial do celular</li><li>Dados salvos na conta do cliente</li></ul>
+        <a class="btn ghost" href="#contato">Pedir o Aplicativo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="sec-head"><h2>Dúvidas frequentes</h2></div>
+    <details><summary>Em quanto tempo meu site fica pronto?</summary><p>O Essencial sai em poucos dias. Sites completos e aplicativos levam de 1 a 3 semanas, dependendo do tamanho do projeto.</p></details>
+    <details><summary>Preciso entender de tecnologia?</summary><p>Não. Eu cuido de tudo: criação, publicação e link. Você só aprova o visual e recebe o site pronto pra divulgar.</p></details>
+    <details><summary>Como eu pago?</summary><p>No Pix ou cartão, com entrada pra começar e o restante só quando o site estiver pronto e aprovado por você.</p></details>
+    <details><summary>E depois que o site estiver no ar?</summary><p>Você pode pedir ajustes e novidades quando quiser. Também ofereço cuidado mensal pra manter tudo atualizado.</p></details>
+  </section>
+
+  <section id="contato">
+    <div class="contact">
+      <div>
+        <h2>Vamos criar o site do seu negócio?</h2>
+        <p>Preencha aqui do lado que eu monto seu pedido de orçamento prontinho pra enviar. Resposta rápida, sem compromisso.</p>
+        <p>⭐ Atendimento direto comigo, do começo ao fim.</p>
+      </div>
+      <form id="quote-form">
+        <label>Seu nome<input name="nome" required placeholder="Ex.: Maria" /></label>
+        <label>Seu negócio<input name="negocio" required placeholder="Ex.: Barbearia, loja de roupas, pet shop…" /></label>
+        <label>O que você quer?
+          <select name="tipo">
+            <option>Site Essencial</option>
+            <option>Site Profissional</option>
+            <option>Aplicativo</option>
+            <option>Ainda não sei, quero uma opinião</option>
+          </select>
+        </label>
+        <label>Me conta sua ideia<textarea name="ideia" rows="3" placeholder="O que você vende? Já tem logo e fotos?"></textarea></label>
+        <button class="btn" type="submit">Montar meu pedido de orçamento</button>
+        <div id="form-msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">FocusWeb — sites, páginas de vendas e aplicativos que vendem por você. WhatsApp: (51) 98041-9311</div></footer>
+
+<script>
+document.getElementById('quote-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const texto = `Olá! Meu nome é ${f.get('nome')}. Tenho um negócio de ${f.get('negocio')} e quero um orçamento de: ${f.get('tipo')}. ${f.get('ideia') || ''}`.trim();
+  const msg = document.getElementById('form-msg');
+  try {
+    window.open('https://wa.me/5551980419311?text=' + encodeURIComponent(texto), '_blank');
+    msg.textContent = '✅ Abrindo seu WhatsApp com o pedido pronto…';
+  } catch {
+    msg.textContent = texto;
+  }
+});
+</script>
+</body>
+</html>
